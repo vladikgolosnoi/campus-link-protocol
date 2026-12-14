@@ -1,0 +1,13 @@
+services:
+  clp:
+    build: .
+    image: campus-link-protocol:local
+    restart: unless-stopped
+    ports:
+      - "8787:8787/tcp"
+      - "8788:8788/udp"
+    environment:
+      CLP_TLS_CERT: ${CLP_TLS_CERT:-}
+      CLP_TLS_KEY: ${CLP_TLS_KEY:-}
+    volumes:
+      - ./certs:/certs:ro

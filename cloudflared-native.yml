@@ -1,0 +1,10 @@
+# Шаблон для ручной настройки cloudflared. Укажите собственный Tunnel и DNS.
+tunnel: REPLACE_WITH_YOUR_TUNNEL_ID
+credentials-file: REPLACE_WITH_YOUR_CREDENTIALS_FILE
+protocol: http2
+no-autoupdate: true
+
+ingress:
+  - hostname: clp.example.com
+    service: http://127.0.0.1:28787
+  - service: http_status:404

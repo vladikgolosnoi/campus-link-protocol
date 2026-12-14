@@ -1,0 +1,9 @@
+# Шаблон. START_PUBLIC_SERVER.ps1 подставит ID, hostname и путь к credentials.
+tunnel: REPLACE_WITH_YOUR_TUNNEL_ID
+credentials-file: REPLACED_BY_START_PUBLIC_SERVER
+protocol: http2
+
+ingress:
+  - hostname: clp.example.com
+    service: http://127.0.0.1:18787
+  - service: http_status:404

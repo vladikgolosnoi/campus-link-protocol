@@ -1,0 +1,49 @@
+# Сборки и результаты компиляции
+/bin/
+/dist/
+**/build/
+**/.gradle/
+**/.kotlin/
+*.exe
+*.dll
+*.so
+*.dylib
+*.apk
+*.aab
+*.zip
+*.tar
+*.tar.gz
+
+# Локальные тесты и журналы
+/.desktop-check/
+/tmp-*
+*.log
+*.out
+
+# Секреты, сертификаты и пользовательские данные
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+*.p12
+*.pfx
+*.jks
+*.keystore
+*credentials*.json
+*identity*.json
+desktop-settings.json*
+certs/*
+!certs/.gitkeep
+
+# Настройки редакторов и операционной системы
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+desktop.ini
+/U
+/s
+/*.png
+/*.jpg
+/*.jpeg
